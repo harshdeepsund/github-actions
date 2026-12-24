@@ -1,5 +1,5 @@
 # This code is from fask-app-ecs
-# Flask app
+# Flask app to check linter working
 from flask import Flask, render_template
 app = Flask(__name__)
 
