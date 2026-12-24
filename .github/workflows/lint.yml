@@ -21,5 +21,5 @@ jobs:
       - name: Install Linter
         run: pip install ruff
         # This step will run the linter
-      - name: Check ghe files for linting
+      - name: Check the files for linting
         run: ruff check .
