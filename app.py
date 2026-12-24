@@ -1,4 +1,5 @@
-# This code is from fask-ecs
+# This code is from fask-app-ecs
+# Fask app
 from flask import Flask, render_template
 app = Flask(__name__)
 
