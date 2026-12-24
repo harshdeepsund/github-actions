@@ -1,0 +1,14 @@
+# What is the goal of your workfow
+# Goal: Whenever someone changes the python code, the linter will check if the syntax, format, indentation (Linting) is correct or not 
+name: Auto Linter
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    # This step will automatically clone the code of the current branch into the runner
+    steps:
+      - name: Checkout/Clone the code
+        uses: actions/checkout@v7
